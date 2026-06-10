@@ -1,0 +1,194 @@
+/* =====================
+   HEADER FIXE
+===================== */
+
+.header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:#f5f0eb;
+
+    padding:20px 0;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    background:#c9bf95;
+
+    color:#000;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    transition:.4s;
+}
+
+.menu a:hover{
+
+    transform:translateY(-4px);
+
+    background:#b8ab79;
+}
+
+.active{
+    background:#a99863 !important;
+}
+
+/* =====================
+   PAGE DIEGO
+===================== */
+
+.province-container{
+
+    max-width:1400px;
+
+    margin:50px auto;
+
+    border:3px solid #795548;
+
+    padding:40px;
+
+    background:#f8f5f2;
+}
+
+.province-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:80px;
+
+    margin-bottom:70px;
+}
+
+.text-content{
+
+    width:45%;
+}
+
+.text-content h2{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+}
+
+.text-content p{
+
+    font-size:22px;
+
+    line-height:1.8;
+}
+
+.image-content{
+
+    width:50%;
+
+    overflow:hidden;
+
+    border-radius:20px;
+}
+
+.image-content img{
+
+    width:75%;
+
+    display:block;
+
+    border-radius:20px;
+
+    transition:1s;
+}
+
+/* Animation permanente */
+
+.image-content img{
+
+    animation:floatPhoto 10s ease-in-out infinite;
+}
+
+/* Mouvement doux */
+
+@keyframes floatPhoto{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Zoom au survol */
+
+.image-content:hover img{
+
+    transform:scale(1.08);
+}
+
+/* Apparition */
+
+.province-card{
+
+    animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .province-card{
+
+        flex-direction:column;
+    }
+
+    .text-content,
+    .image-content{
+
+        width:100%;
+    }
+
+    .text-content h2{
+
+        font-size:32px;
+    }
+
+}
